@@ -124,3 +124,6 @@ white        = "dddddd"
 regular = "Ubuntu"
 monospace = "Fira Code"
 size = 12
+
+[claude.files]
+"claude/hooks" = "~/.claude/hooks"
