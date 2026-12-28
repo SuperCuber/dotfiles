@@ -50,6 +50,7 @@ vim.opt.undofile = true
 -- List
 vim.opt.list = true
 vim.opt.listchars = "tab:»·,trail:·,extends:>"
+vim.opt.showbreak = "↪"
 
 -- Splits
 vim.opt.splitright = true
